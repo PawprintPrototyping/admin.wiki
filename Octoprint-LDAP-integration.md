@@ -1,7 +1,7 @@
 1. Install OctoPi, and IPA join the Pi.
 1. Install [Octoprint Auth-LDAP](https://github.com/gillg/OctoPrint-LDAP)
-  * As the `pi` user, you can shell into the octopi venv with: `source ~/oprint/bin/activate`
-  * `pip install https://github.com/battis/OctoPrint-LDAP/archive/master.zip`
+    * As the `pi` user, you can shell into the octopi venv with: `source ~/oprint/bin/activate`
+    * `pip install https://github.com/battis/OctoPrint-LDAP/archive/master.zip`
 1. Edit `~/.octoprint/config.yaml` and add this configuration block under `plugins:`
     auth_ldap:
         _config_version: 3
