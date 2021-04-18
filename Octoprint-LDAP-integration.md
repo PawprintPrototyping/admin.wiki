@@ -11,5 +11,5 @@
             search_base: dc=pawprint,dc=space
             uri: ldap://ipa.pawprint.space
 
-
+1. Restart octoprint: `sudo systemctl restart octoprint`
 New users will be created as they login.
